@@ -10,7 +10,7 @@ IMPORTANT: In development, caching is disabled by default in Rails. To benefit f
 
 ## Try it
 
-[https://weather-finder.com](https://weather-finder-02441c216c89.herokuapp.com/)
+[~https://weather-finder.com(disabled)~](https://weather-finder-02441c216c89.herokuapp.com/)
 
 
 ## Screenshot
